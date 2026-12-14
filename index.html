@@ -3,756 +3,430 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohamed Elsadany · ERP & Software Engineer</title>
+  <meta name="description"
+    content="Mohamed Elsadany, ERP & Software Engineer in Cairo with 8+ years building web and mobile products with React, Next.js, TypeScript, Frappe, Odoo and Flutter.">
   <meta name="keywords"
-    content="Elsadany lifecodess,portfolio,lifecodes, Elsadany sable, lifecodess,personal portfolio lifecodes, portfolio design, portfolio website, personal portfolio" />
-  <meta name="description" content="Welcome to Mohamed Elsadany's Portfolio. Frontend Developer." />
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="./assests/css/style.css">
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
-    integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
-    crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <!-- Favicon -->
-  <link id='favicon' rel="shortcut icon" href="./assests/images/favicon.png" type="image/x-png">
+    content="Mohamed Elsadany, Software Engineer, ERP, Frappe, Odoo, React, Next.js, TypeScript, Flutter, Frontend, Cairo, Egypt">
+  <meta name="theme-color" content="#07080d">
+  <meta property="og:title" content="Mohamed Elsadany · ERP & Software Engineer">
+  <meta property="og:description"
+    content="8+ years building scalable web apps. React, Next.js, TypeScript, Frappe, Odoo and Flutter.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mohelsadany.github.io/portfolio/">
+  <meta property="og:image" content="https://mohelsadany.github.io/portfolio/assests/images/web/headshot.webp">
+  <link rel="icon" href="./assests/images/favicon.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./assests/css/main.css">
+
   <script>
-    (function(w){
-        var k="nudgify",n=w[k]||(w[k]={});
-        n.uuid="8a5ff06a-241f-4a97-b382-d2662010eaaa";
-        var d=document,s=d.createElement("script");
-        s.src="https://pixel.nudgify.com/pixel.js";
-        s.async=1;
-        s.charset="utf-8";
-        d.getElementsByTagName("head")[0].appendChild(s)
+    (function (w) {
+      var k = "nudgify", n = w[k] || (w[k] = {});
+      n.uuid = "8a5ff06a-241f-4a97-b382-d2662010eaaa";
+      var d = document, s = d.createElement("script");
+      s.src = "https://pixel.nudgify.com/pixel.js";
+      s.async = 1;
+      s.charset = "utf-8";
+      d.getElementsByTagName("head")[0].appendChild(s)
     })(window)
-</script>
-  <title>Portfolio | Elsadany</title>
+  </script>
 </head>
 
-<body oncontextmenu="return false">
+<body>
+  <!-- inline icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+    <symbol id="i-medium" viewBox="0 0 24 24"><path fill="currentColor" d="M13.54 12a6.8 6.8 0 1 1-13.6 0 6.8 6.8 0 0 1 13.6 0Zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42ZM24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12Z"/></symbol>
+    <symbol id="i-dev" viewBox="0 0 24 24"><path fill="currentColor" d="M7.42 10.05c-.18-.16-.46-.23-.84-.23H6v4.36h.58c.37 0 .65-.08.84-.23.2-.16.3-.4.3-.73v-2.44c0-.33-.1-.57-.3-.73ZM22.5 2h-21C.67 2 0 2.67 0 3.5v17c0 .83.67 1.5 1.5 1.5h21c.83 0 1.5-.67 1.5-1.5v-17c0-.83-.67-1.5-1.5-1.5ZM8.9 13.4c0 .84-.26 1.48-.79 1.92-.52.43-1.23.65-2.13.65H4.31V8.03h1.7c.9 0 1.6.22 2.11.65.52.43.78 1.07.78 1.92v2.8Zm5.06-3.86h-2.45v1.86h1.5v1.5h-1.5v1.86h2.45v1.5h-2.86c-.55 0-1-.45-1-1V9.04c0-.55.45-1 1-1h2.86v1.5Zm4.68 5.83c-.65 1.52-1.8 1.22-2.32 0l-1.89-7.34h1.6l1.45 5.6 1.44-5.6h1.6l-1.88 7.34Z"/></symbol>
+    <symbol id="i-hackerrank" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c1.29 0 9.68 4.84 10.32 5.96.65 1.11.65 10.97 0 12.08C21.68 19.16 13.29 24 12 24S2.32 19.16 1.68 18.04C1.03 16.93 1.03 7.07 1.68 5.96 2.32 4.84 10.71 0 12 0Zm2.55 6.35v4.17H9.45V6.35H7.34v11.3h2.11v-5.19h5.1v5.19h2.11V6.35h-2.11Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm18 2-10 7L2 6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 9h11v11H9zM5 15H4V4h11v1"/></symbol>
+  </svg>
 
-  <!-- pre loader -->
-  <div class="loader-container">
-    <img draggable="false" src="./assests/images/preloader.gif" alt="">
-  </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
 
-  <!-- navbar starts -->
-  <header>
-    <a href="./index.html" class="logo"><i class="fab fa-node-js"></i> Elsadany</a>
-
-    <div id="menu" class="fas fa-bars"></div>
-    <nav class="navbar">
-      <ul>
-        <li><a class="active" href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <!-- <li><a href="#contact">Contact</a></li> -->
-      </ul>
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo" aria-label="Home"><span class="logo-mark">ME</span><span class="logo-text">elsadany<span class="blink">_</span></span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
     </nav>
+    <a href="./assests/Mohamed-Elsadany-CV.pdf" class="btn btn-ghost btn-sm nav-cv" target="_blank" rel="noopener">Résumé</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
   </header>
-  <!-- navbar ends -->
 
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <canvas id="constellation" aria-hidden="true"></canvas>
+      <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="grid-bg" aria-hidden="true"></div>
 
-  <!-- hero section starts -->
-  <section class="home" id="home">
-    <div id="particles-js"></div>
-
-    <div class="content">
-      <h3>Hi There,<br /> I'm Mohamed <span>Elsadany</span></h3>
-      <p>i am <span class="typing-text"></span></p>
-      <a href="#about" class="btn"><span>About Me</span>
-        <i class="fas fa-arrow-circle-down"></i>
-      </a>
-      <div class="socials">
-        <ul class="social-icons">
-          <li><a class="linkedin" href="https://www.linkedin.com/in/mohamed-elsadany-30427487/" target="_blank"><i
-                class="fab fa-linkedin"></i></a></li>
-          <li><a class="github" href="https://github.com/mohelsadany" target="_blank"><i class="fab fa-github"></i></a>
-          </li>
-          <!-- <li><a class="twitter" href="https://twitter.com/jigar_sab" target="_blank"><i class="fab fa-twitter"></i></a></li> -->
-          <!-- <li><a class="telegram" href="https://t.me/lifecode5" target="_blank"><i class="fab fa-telegram-plane"></i></a></li> -->
-          <!-- <li><a class="instagram" href="#"><i class="fab fa-instagram" target="_blank"></i></a></li> -->
-          <li><a class="dev" href="https://www.hackerrank.com/mohelsadany" target="_blank"><i
-                class="fab fa-hackerrank"></i></a></li>
-          <li><a class="dev" href="https://medium.com/@mohamed.elsadany" target="_blank"><i
-                class="fab fa-medium-m"></i></a></li>
-          <li><a class="dev" href="https://dev.to/mohelsadany" target="_blank"><i class="fab fa-dev"></i></a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="image">
-      <!-- <img draggable="false" class="tilt" src="./assests/images/hero.png" alt=""> -->
-    </div>
-  </section>
-  <!-- hero section ends -->
-
-
-  <!-- about section starts -->
-  <section class="about" id="about">
-    <h2 class="heading"><i class="fas fa-user-alt"></i> About <span>Me</span></h2>
-
-    <div class="row">
-
-      <div class="image">
-        <img draggable="false" class="tilt" src="./assests/images/WhatsApp Image 2021-10-28 at 1.27.04 PM.JPG" alt="">
-      </div>
-      <div class="content">
-        <h3>I'm Mohamed Elsadany</h3>
-        <span class="tag">Frontend Developer</span>
-        <p>
-          I graduated with a CS degree in 2018, and was offered a frontend position from a Tajawal company I had
-          interned with. I loved working with tech team and
-          growing my skills. After that, I stayed a full year and learned about how to work in team and building systems
-          website successfully. I left at the 1-year-mark
-          to keep track of a very similar position within an industry in fly365 I’m much more excited about booking
-          flight and hotels. I’ve been at this booking start-up
-          companies for 1.5 years with this field and I feel ready to take my career to the next level so, I'm join OLIT
-          company they build a huge system I work in FM
-          (Facilities Management & Workspace Solutions) system.
-        </p>
-
-        <div class="box-container">
-          <div class="box">
-            <!-- <p><span> age: </span> 18</p> -->
-            <!-- <p><span> phone : </span> +91 704-302-4736</p> -->
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="pulse-dot"></span> Based in Cairo, Egypt · 8+ years shipping</p>
+          <h1 class="hero-title reveal">
+            <span class="line">Hi, I'm Mohamed.</span>
+            <span class="line">I build <span class="gradient-text">software</span></span>
+            <span class="line">that businesses run on.</span>
+          </h1>
+          <p class="hero-role reveal"><span class="mono">&gt;</span> <span id="roleText" class="mono role-text">ERP & Software Engineer</span><span class="caret"></span></p>
+          <p class="hero-sub reveal">From ERP systems on Frappe and Odoo to real-estate platforms in Next.js and mobile apps in Flutter, I turn complex workflows into fast, friendly products.</p>
+          <div class="hero-cta reveal">
+            <a href="#projects" class="btn btn-primary magnetic">See my work <svg><use href="#i-down" /></svg></a>
+            <a href="#contact" class="btn btn-ghost magnetic">Get in touch</a>
           </div>
-          <div class="box">
-            <!-- <p><span> email : </span> jigarsable21@gmail.com</p> -->
-            <!-- <p><span> place : </span> Gujarat, India - 396195</p> -->
-          </div>
+          <ul class="socials reveal" aria-label="Social links">
+            <li><a href="https://github.com/mohelsadany" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-github" /></svg></a></li>
+            <li><a href="https://www.linkedin.com/in/mohamed-elsadany-30427487/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-linkedin" /></svg></a></li>
+            <li><a href="https://medium.com/@mohamed.elsadany" target="_blank" rel="noopener" aria-label="Medium"><svg><use href="#i-medium" /></svg></a></li>
+            <li><a href="https://dev.to/mohelsadany" target="_blank" rel="noopener" aria-label="DEV"><svg><use href="#i-dev" /></svg></a></li>
+            <li><a href="https://www.hackerrank.com/mohelsadany" target="_blank" rel="noopener" aria-label="HackerRank"><svg><use href="#i-hackerrank" /></svg></a></li>
+          </ul>
         </div>
 
-        <div class="resumebtn">
-          <a href="./assests/images/Mohamed Elsadany's Front-end Resume.pdf" class="btn"><span>Resume</span>
-            <i class="fas fa-chevron-right"></i>
+        <div class="hero-visual reveal">
+          <div class="avatar-wrap tilt">
+            <div class="avatar-ring"></div>
+            <img src="./assests/images/web/headshot.webp" alt="Mohamed Elsadany" width="640" height="640" class="avatar">
+            <span class="chip float f1">⚛ React</span>
+            <span class="chip float f2">▲ Next.js</span>
+            <span class="chip float f3">◆ Frappe</span>
+            <span class="chip float f4">◉ Flutter</span>
+          </div>
+          <div class="code-card glass reveal">
+            <div class="code-head"><i></i><i></i><i></i><span>engineer.ts</span></div>
+<pre><code><span class="k">const</span> <span class="v">mohamed</span> = {
+  <span class="p">role</span>: <span class="s">"ERP & Software Engineer"</span>,
+  <span class="p">stack</span>: [<span class="s">"React"</span>, <span class="s">"Next.js"</span>, <span class="s">"Frappe"</span>],
+  <span class="p">building</span>: <span class="s">"Mantaqaty"</span>,
+  <span class="p">mentoring</span>: <span class="b">true</span>,
+};</code></pre>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll to about"><span></span></a>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats container" aria-label="Highlights">
+      <div class="stat reveal"><strong><span class="count" data-to="8">0</span>+</strong><span>years building for the web</span></div>
+      <div class="stat reveal"><strong><span class="count" data-to="5">0</span></strong><span>companies, from startups to enterprise</span></div>
+      <div class="stat reveal"><strong><span class="count" data-to="40">0</span>+</strong><span>projects listed on Mantaqaty</span></div>
+      <div class="stat reveal"><strong><span class="count" data-to="3">0</span></strong><span>projects in progress right now</span></div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker mono">01 · about</p>
+          <h2>Frontend roots, <span class="gradient-text">full-product</span> mindset.</h2>
+        </header>
+
+        <div class="bento">
+          <article class="card bento-main spotlight reveal">
+            <p>I'm a senior software engineer with <strong>8 years</strong> of experience building scalable web applications. I started on large consumer travel sites at Tajawal and Fly365, then spent years on enterprise systems, and today most of my work is in <strong>ERP</strong>: Frappe Framework development for client companies, hands-on Odoo work, and an ERP implementation for an IQF frozen-foods company.</p>
+            <p>My foundation is React and TypeScript, with a track record in large-scale migrations and frontend performance. I care about AI-integrated workflows, and I enjoy mentoring junior developers through code review.</p>
+            <a href="./assests/Mohamed-Elsadany-CV.pdf" class="link-arrow" target="_blank" rel="noopener">Download my résumé <svg><use href="#i-arrow" /></svg></a>
+          </article>
+          <article class="card spotlight reveal">
+            <span class="card-icon">◆</span>
+            <h3>ERP systems</h3>
+            <p>Frappe 15 customizations, Odoo, and client-specific features across whole ERP suites.</p>
+          </article>
+          <article class="card spotlight reveal">
+            <span class="card-icon">⚛</span>
+            <h3>Modern frontend</h3>
+            <p>React, Next.js and TypeScript, from AngularJS migrations to Next.js 16 platforms.</p>
+          </article>
+          <article class="card spotlight reveal">
+            <span class="card-icon">◉</span>
+            <h3>Mobile</h3>
+            <p>Flutter apps at Nana, Expo / React Native for Direkt, and PWAs for Fly365.</p>
+          </article>
+          <article class="card spotlight reveal">
+            <span class="card-icon">✦</span>
+            <h3>AI & mentoring</h3>
+            <p>AI advisors and chat flows in products, and code reviews that grow the team.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MARQUEE ===== -->
+    <section class="marquee" aria-label="Technologies">
+      <div class="marquee-track">
+        <span>React</span><span>Next.js</span><span>TypeScript</span><span>Frappe</span><span>Odoo</span><span>Flutter</span><span>React Native</span><span>Angular</span><span>Vue.js</span><span>Node.js</span><span>NestJS</span><span>FastAPI</span><span>PostgreSQL</span><span>Tailwind CSS</span><span>Redux</span><span>Python</span>
+        <span aria-hidden="true">React</span><span aria-hidden="true">Next.js</span><span aria-hidden="true">TypeScript</span><span aria-hidden="true">Frappe</span><span aria-hidden="true">Odoo</span><span aria-hidden="true">Flutter</span><span aria-hidden="true">React Native</span><span aria-hidden="true">Angular</span><span aria-hidden="true">Vue.js</span><span aria-hidden="true">Node.js</span><span aria-hidden="true">NestJS</span><span aria-hidden="true">FastAPI</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">Tailwind CSS</span><span aria-hidden="true">Redux</span><span aria-hidden="true">Python</span>
+      </div>
+      <div class="marquee-track reverse" aria-hidden="true">
+        <span>Stripe</span><span>Docker</span><span>GitHub Actions</span><span>Redis</span><span>Expo</span><span>Zustand</span><span>TanStack Query</span><span>Radix UI</span><span>Material UI</span><span>Sass</span><span>Webpack</span><span>PWA</span><span>WhatsApp Cloud API</span><span>Git</span>
+        <span>Stripe</span><span>Docker</span><span>GitHub Actions</span><span>Redis</span><span>Expo</span><span>Zustand</span><span>TanStack Query</span><span>Radix UI</span><span>Material UI</span><span>Sass</span><span>Webpack</span><span>PWA</span><span>WhatsApp Cloud API</span><span>Git</span>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker mono">02 · featured work</p>
+          <h2>Things I'm <span class="gradient-text">building</span> right now.</h2>
+        </header>
+
+        <div class="projects">
+          <article class="project project-lg tilt spotlight reveal">
+            <div class="project-visual v-mantaqaty" aria-hidden="true">
+              <div class="mock">
+                <div class="mock-bar"><i></i><i></i><i></i><span>mantaqaty.com</span></div>
+                <div class="mock-body">
+                  <div class="mock-search"><span>🔍 Apartments in Sadat City…</span></div>
+                  <div class="mock-grid"><b></b><b></b><b></b><b></b><b></b><b></b></div>
+                  <div class="mock-pin p1"></div><div class="mock-pin p2"></div><div class="mock-pin p3"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-meta mono">PropTech · Live · Web + iOS + Android</p>
+              <h3>Mantaqaty</h3>
+              <p>A real-estate platform for Sadat City, Egypt that connects buyers with verified developers. Built with a small team and live on the web, Google Play and the App Store.</p>
+              <ul class="bullets">
+                <li>Next.js 16 frontend with listings open to browse without sign-up</li>
+                <li>Smart search, an AI property advisor, map browsing and market trends</li>
+                <li>10 verified developers and ~40 projects with unit-level prices and installment plans</li>
+                <li>Messenger and WhatsApp Business Cloud API webhooks feed one CRM</li>
+              </ul>
+              <ul class="tags"><li>Next.js 16</li><li>React</li><li>PWA</li><li>Webhooks</li><li>AI</li></ul>
+              <div class="project-links">
+                <a href="https://mantaqaty.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Visit site <svg><use href="#i-arrow" /></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project tilt spotlight reveal">
+            <div class="project-visual v-direkt" aria-hidden="true">
+              <div class="journey">
+                <span>Anonymous</span><span>AI chat</span><span>Matches</span><span>Call</span><span>Reveal</span><span>Deal</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-meta mono">Privacy-first real estate · In progress</p>
+              <h3>Direkt</h3>
+              <p>A real-estate website and app for Egypt with no login at all. Buyers stay anonymous until they choose to share their details, through a six-stage journey with AI discovery chat in Egyptian Arabic and bridged calls.</p>
+              <ul class="tags"><li>Next.js 15</li><li>React 19</li><li>Expo</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li></ul>
+              <div class="project-links">
+                <a href="https://go-direkt.com" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Visit site <svg><use href="#i-arrow" /></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project tilt spotlight reveal">
+            <div class="project-visual v-erp" aria-hidden="true">
+              <div class="erp">
+                <div class="erp-row"><span>Raw intake</span><b style="--w:82%"></b></div>
+                <div class="erp-row"><span>IQF freezing</span><b style="--w:64%"></b></div>
+                <div class="erp-row"><span>Cold storage</span><b style="--w:91%"></b></div>
+                <div class="erp-row"><span>Dispatch</span><b style="--w:47%"></b></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-meta mono">ERP · In progress</p>
+              <h3>ERP for an IQF frozen-foods company</h3>
+              <p>Implementing an ERP system, delivered by my company, for an individually-quick-frozen foods producer.</p>
+              <ul class="tags"><li>ERP</li><li>Frappe</li><li>Implementation</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker mono">03 · experience</p>
+          <h2>Where I've <span class="gradient-text">shipped</span>.</h2>
+        </header>
+
+        <ol class="timeline" id="timeline">
+          <li class="tl-item reveal">
+            <div class="tl-date mono">Apr 2026 – May 2026</div>
+            <div class="tl-card card spotlight">
+              <h3>Frontend Software Engineer <span>@ TRX Solutions</span></h3>
+              <ul>
+                <li>Built a custom ERP system frontend with React and TypeScript, including features for specific client companies.</li>
+                <li>Developed enterprise solutions on the Frappe Framework and refactored the Frappe 15 interface for better look and performance.</li>
+                <li>Ran code reviews and mentored junior developers.</li>
+              </ul>
+              <ul class="tags"><li>React</li><li>TypeScript</li><li>Frappe 15</li></ul>
+            </div>
+          </li>
+          <li class="tl-item reveal">
+            <div class="tl-date mono">Dec 2021 – Mar 2026</div>
+            <div class="tl-card card spotlight">
+              <h3>Frontend & Mobile Engineer <span>@ Nana</span></h3>
+              <ul>
+                <li>Developed and optimized the Flutter mobile app, adding features to improve functionality and engagement.</li>
+                <li>Worked with the Odoo ERP platform and built React + Redux single-page apps.</li>
+                <li>Turned designs into responsive, fast UIs and presented mock-ups to clients.</li>
+              </ul>
+              <ul class="tags"><li>Flutter</li><li>Odoo</li><li>React</li><li>Redux</li></ul>
+            </div>
+          </li>
+          <li class="tl-item reveal">
+            <div class="tl-date mono">Sep 2020 – Nov 2021</div>
+            <div class="tl-card card spotlight">
+              <h3>Frontend Developer <span>@ OLIT</span></h3>
+              <ul>
+                <li>Built a facility management (FM) system and the Alawaly and Digital Transformation in Asir websites.</li>
+              </ul>
+              <ul class="tags"><li>Angular 10</li><li>NgRx</li><li>TypeScript</li><li>Sass</li></ul>
+            </div>
+          </li>
+          <li class="tl-item reveal">
+            <div class="tl-date mono">Jan 2020 – Jun 2020</div>
+            <div class="tl-card card spotlight">
+              <h3>Frontend Developer <span>@ Fly365</span></h3>
+              <ul>
+                <li>Helped build a new mobile booking experience as a progressive web app.</li>
+              </ul>
+              <ul class="tags"><li>Vue.js</li><li>PWA</li><li>Webpack</li></ul>
+            </div>
+          </li>
+          <li class="tl-item reveal">
+            <div class="tl-date mono">Jul 2018 – Oct 2019</div>
+            <div class="tl-card card spotlight">
+              <h3>Frontend Web Developer <span>@ Tajawal</span></h3>
+              <ul>
+                <li>Migrated Tajawal and Almosafer from AngularJS to React and moved class components to hooks.</li>
+                <li>Joined as an intern in July 2018 and went full-time that November.</li>
+              </ul>
+              <ul class="tags"><li>React</li><li>Redux</li><li>Styled Components</li></ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== EARLIER WORK ===== -->
+    <section class="section section-tight" id="archive">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker mono">04 · earlier work</p>
+          <h2>From the <span class="gradient-text">archive</span>.</h2>
+        </header>
+        <div class="archive">
+          <figure class="shot reveal">
+            <img src="./assests/images/web/fm.webp" alt="Facility management system dashboard" loading="lazy">
+            <figcaption><strong>Facility Management System</strong><span>OLIT · Angular, Angular Material</span></figcaption>
+          </figure>
+          <a class="shot reveal" href="http://www.alawaly.net/" target="_blank" rel="noopener">
+            <img src="./assests/images/web/alawaly.webp" alt="Alawaly company website" loading="lazy">
+            <figcaption><strong>Alawaly Website</strong><span>OLIT · HTML, Sass, jQuery</span></figcaption>
+          </a>
+          <a class="shot reveal" href="http://tp.ah.gov.sa/index.html" target="_blank" rel="noopener">
+            <img src="./assests/images/web/asir.webp" alt="Digital Transformation in Asir website" loading="lazy">
+            <figcaption><strong>Digital Transformation in Asir</strong><span>OLIT · Ministry of Health site</span></figcaption>
+          </a>
+          <figure class="shot reveal">
+            <img src="./assests/images/web/fly365.webp" alt="Fly365 mobile booking web app" loading="lazy">
+            <figcaption><strong>Fly365 PWA</strong><span>Fly365 · Vue.js</span></figcaption>
+          </figure>
+          <a class="shot reveal" href="https://www.tajawal.com/en" target="_blank" rel="noopener">
+            <img src="./assests/images/web/tajawal.webp" alt="Tajawal travel booking site" loading="lazy">
+            <figcaption><strong>Tajawal & Almosafer</strong><span>Tajawal · React migration</span></figcaption>
           </a>
         </div>
-
       </div>
-    </div>
-  </section>
-  <!-- about section ends -->
+    </section>
 
-  <!-- skills section starts -->
-  <section class="skills" id="skills">
-
-    <h2 class="heading"><i class="fas fa-laptop-code"></i> Skills & <span>Abilities</span></h2>
-
-    <div class="container">
-      <div class="row">
-        <div class="col">
-
-          <div class="bar">
-            <div class="info">
-              <i class="fab fa-html5">
-                <span>HTML</span></i>
-              <span>90%</span>
-            </div>
-            <div class="line html"></div>
+    <!-- ===== SKILLS ===== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker mono">05 · toolbox</p>
+          <h2>What I <span class="gradient-text">work with</span>.</h2>
+        </header>
+        <div class="skills">
+          <div class="card spotlight reveal">
+            <h3>Frontend</h3>
+            <ul class="tags"><li>React</li><li>Next.js</li><li>TypeScript</li><li>JavaScript (ES6+)</li><li>Angular</li><li>Vue.js</li><li>Redux</li><li>HTML5</li><li>CSS3 / Sass</li><li>Tailwind CSS</li><li>Material UI</li></ul>
           </div>
-
-          <div class="bar">
-            <div class="info">
-              <i class="fab fa-css3-alt">
-                <span>CSS</span></i>
-              <span>92%</span>
-            </div>
-            <div class="line css"></div>
+          <div class="card spotlight reveal">
+            <h3>ERP</h3>
+            <ul class="tags"><li>Frappe Framework</li><li>Frappe 15 UI</li><li>Odoo</li><li>Client customizations</li></ul>
           </div>
-
-          <div class="bar">
-            <div class="info">
-              <i class="fab fa-js-square">
-                <span>Javascript</span></i>
-              <span>82%</span>
-            </div>
-            <div class="line javascript"></div>
+          <div class="card spotlight reveal">
+            <h3>Mobile</h3>
+            <ul class="tags"><li>Flutter</li><li>Expo / React Native</li><li>PWA</li></ul>
           </div>
-
-          <div class="bar">
-            <div class="info">
-              <i class="fab fa-bootstrap">
-                <span>Bootstrap</span></i>
-              <span>73%</span>
-            </div>
-            <div class="line bootstrap"></div>
+          <div class="card spotlight reveal">
+            <h3>Backend</h3>
+            <ul class="tags"><li>Node.js</li><li>Express</li><li>NestJS</li><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Stripe</li></ul>
           </div>
-
-          <div class="bar">
-            <div class="info">
-              <i class="fab fa-sass">
-                <span>Sass</span></i>
-              <span>70%</span>
-            </div>
-            <div class="line sass"></div>
+          <div class="card spotlight reveal">
+            <h3>Tooling</h3>
+            <ul class="tags"><li>Git</li><li>GitHub Actions</li><li>Docker</li><li>Webpack</li><li>Software testing</li></ul>
           </div>
-
-          <div class="bar">
-            <div class="info">
-              <i class="fab fa-angular">
-                <span>Angular</span></i>
-              <span>80%</span>
-            </div>
-            <div class="line angular"></div>
-          </div>
-
-          <div class="bar">
-            <div class="info">
-              <i class="fab fa-angular">
-                <span>Typescript</span></i>
-              <span>75%</span>
-            </div>
-            <div class="line typescript"></div>
-          </div>
-
-          <div class="bar">
-            <div class="info">
-              <i class="fab fa-react">
-                <span>React JS</span></i>
-              <span>60%</span>
-            </div>
-            <div class="line reactjs"></div>
-          </div>
-        </div>
-
-        <div class="col">
-          <div class="bar">
-            <div class="info">
-              <i class="fab fa-js-square">
-                <span>ES6</span></i>
-              <span>80%</span>
-            </div>
-            <div class="line ES6"></div>
-          </div>
-
-          <div class="bar">
-            <div class="info">
-              <i class="fab fa-vuejs">
-                <span>Veu JS</span></i>
-              <span>50%</span>
-            </div>
-            <div class="line vuejs"></div>
-          </div>
-
-          <div class="bar">
-            <div class="info">
-              <i class="fab fa-android">
-                <span>Mongo DB</span></i>
-              <span>50%</span>
-            </div>
-            <div class="line mongoDB"></div>
-          </div>
-
-          <div class="bar">
-            <div class="info">
-              <i class="fab fa-node-js">
-                <span>NodeJS</span></i>
-              <span>70%</span>
-            </div>
-            <div class="line nodejs"></div>
-          </div>
-
-          <div class="bar">
-            <div class="info">
-              <i class="fas fa-code-branch">
-                <span>Git & GitHub | VCS</span></i>
-              <span>88%</span>
-            </div>
-            <div class="line vcs"></div>
-          </div>
-
-          <div class="bar">
-            <div class="info">
-              <i class="fab fa-wordpress-simple">
-                <span>Express JS</span></i>
-              <span>50%</span>
-            </div>
-            <div class="line expressjs"></div>
-          </div>
-
-          <div class="bar">
-            <div class="info">
-              <i class="fas fa-server">
-                <span>Next JS</span></i>
-              <span>75%</span>
-            </div>
-            <div class="line nextjs"></div>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- skills section ends -->
-
-
-  <!-- education section starts -->
-  <section class="education" id="education">
-
-    <h1 class="heading"><i class="fas fa-graduation-cap"></i> My <span>Education</span></h1>
-
-    <p class="qoute">Education is not the learning of facts, but the training of the mind to think.</p>
-
-    <div class="box-container">
-
-      <div class="box">
-        <div class="image">
-          <img draggable="false" src="./assests/images/educat/college.jpg" alt="college">
-        </div>
-        <div class="content">
-          <h3>Bachelor of computer science and information technology</h3>
-          <p>October 6 University |O6U</p>
-          <h4>2014-2018</h4>
-        </div>
-      </div>
-
-      <div class="box">
-        <div class="image">
-          <img draggable="false" src="./assests/images/educat/Screenshot 2021-09-08 145320.png"
-            alt="Front End Web Development Professional">
-        </div>
-        <div class="content">
-          <h3>Front-End Web Development with React</h3>
-          <p>The Hong Kong University of Science and Techology</p>
-          <h4>09-2021</h4>
-        </div>
-      </div>
-
-      <div class="box">
-        <div class="image">
-          <img draggable="false" src="./assests/images/educat/65618747-593a-474e-a855-fafe1e894441.svg" alt="college">
-        </div>
-        <div class="content">
-          <h3>Front End Web Development Professional</h3>
-          <p>Udacity</p>
-          <h4>09-2021</h4>
-        </div>
-      </div>
-
-      <div class="box">
-        <div class="image">
-          <img draggable="false" src="./assests/images/educat/Screen Shot 2022-04-19 at 11.03.16 PM.png" alt="college">
-        </div>
-        <div class="content">
-          <h3>Crash Course on Python</h3>
-          <p>Google</p>
-          <h4>04-2022</h4>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- education section ends -->
-
-
-  <!-- work project section starts -->
-  <section class="work" id="work">
-
-    <h2 class="heading"><i class="fas fa-laptop-code"></i> Projects <span>Made</span></h2>
-
-    <div class="box-container">
-
-
-      <div class="box tilt">
-        <img draggable="false" src="./assests/images/projects/Facility.png" alt="Facility Management" />
-        <div class="content">
-          <div class="tag">
-            <h3>Facility Management System</h3>
-          </div>
-          <div class="desc">
-            <p>
-              Software enables organizations to manage their entire repair and maintenance program, we built it using
-              Angular , Angular Material, Typescript, Sass, Rest API, ASP.NET, Node JS.
-            </p>
-            <div class="btns">
-              <!-- <a href="https://jigar-sable.github.io/JavaScript-Projects" class="btn" target="_blank"><i class="fas fa-eye"></i> View</a> -->
-              <!-- <a href="https://github.com/jigar-sable/JavaScript-Projects" class="btn" target="_blank"><i class="fas fa-code"></i> Code</a> -->
-            </div>
+          <div class="card spotlight reveal">
+            <h3>Learning & writing</h3>
+            <ul class="plain">
+              <li>B.Sc. Computer Science & IT, October 6 University (2014–2018)</li>
+              <li>Front-End Web Development with React · HKUST</li>
+              <li>Front End Web Developer Nanodegree · Udacity</li>
+              <li>JavaScript Algorithms & Data Structures · freeCodeCamp</li>
+              <li><a href="https://medium.com/@mohamed.elsadany" target="_blank" rel="noopener">Articles on Medium</a>: arrow functions, why SEO matters</li>
+            </ul>
           </div>
         </div>
       </div>
+    </section>
 
-
-
-      <div class="box tilt">
-        <img draggable="false" src="./assests/images/projects/Awalay.png" alt="Alawaly Website" />
-        <div class="content">
-          <div class="tag">
-            <h3>Alawaly Website</h3>
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="aurora small" aria-hidden="true"><span></span><span></span></div>
+          <p class="kicker mono">06 · contact</p>
+          <h2>Let's build something<br><span class="gradient-text">people rely on.</span></h2>
+          <p>Have a role, an ERP rollout or a product idea? My inbox is open.</p>
+          <div class="contact-actions">
+            <a href="mailto:mohelsadany@gmail.com" class="btn btn-primary btn-lg magnetic"><svg><use href="#i-mail" /></svg> mohelsadany@gmail.com</a>
+            <button class="btn btn-ghost btn-lg" id="copyEmail" data-email="mohelsadany@gmail.com"><svg><use href="#i-copy" /></svg> <span>Copy email</span></button>
           </div>
-          <div class="desc">
-            <p>
-              Implemented Alawaly website to show Alawaly company projects, it is content website, we built it using
-              HTML, Sass, Bootstrap, Javascript, jQuery.
-
-            </p>
-            <div class="btns">
-              <a href="http://www.alawaly.net/" class="btn" target="_blank"><i class="fas fa-eye"></i> View</a>
-              <!-- <a href="https://github.com/jigar-sable/Portfolio-Website" class="btn" target="_blank">Code <i class="fas fa-code"></i></a> -->
-            </div>
-          </div>
+          <ul class="socials center" aria-label="Social links">
+            <li><a href="https://github.com/mohelsadany" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-github" /></svg></a></li>
+            <li><a href="https://www.linkedin.com/in/mohamed-elsadany-30427487/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-linkedin" /></svg></a></li>
+            <li><a href="https://medium.com/@mohamed.elsadany" target="_blank" rel="noopener" aria-label="Medium"><svg><use href="#i-medium" /></svg></a></li>
+            <li><a href="https://dev.to/mohelsadany" target="_blank" rel="noopener" aria-label="DEV"><svg><use href="#i-dev" /></svg></a></li>
+            <li><a href="https://www.hackerrank.com/mohelsadany" target="_blank" rel="noopener" aria-label="HackerRank"><svg><use href="#i-hackerrank" /></svg></a></li>
+          </ul>
         </div>
       </div>
+    </section>
+  </main>
 
+  <footer class="footer container">
+    <p class="mono">© <span id="year">2026</span> Mohamed Elsadany · Cairo, Egypt</p>
+    <a href="#home" class="mono">Back to top ↑</a>
+  </footer>
 
-
-      <div class="box tilt">
-        <img draggable="false" src="./assests/images/projects/02-drop down.png" alt="Digital Transformation Website" />
-        <div class="content">
-          <div class="tag">
-            <h3>Digital Transformation Website</h3>
-          </div>
-          <div class="desc">
-            <p>
-              Implement Digital Transformation for ministry of health in Asir website to show the ministry vision in
-              Digital Transformation in all fields in SA, it is content website, we built it using HTML, Sass,
-              Bootstrap, Javascript, jQuery.
-            </p>
-            <div class="btns">
-              <a href="http://tp.ah.gov.sa/index.html" class="btn" target="_blank"><i class="fas fa-eye"></i> View</a>
-              <!-- <a href="https://github.com/jigar-sable/Android-Webview" class="btn" target="_blank">Code <i class="fas fa-code"></i></a> -->
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="box tilt">
-        <img draggable="false" src="./assests/images/projects/fly365 2.jpg" alt="Fly 365 Website" />
-        <div class="content">
-          <div class="tag">
-            <h3>Fly 365 Website</h3>
-          </div>
-          <div class="desc">
-            <p>
-              Fly365.com is an online travel agency company with a fresh approach to the business of providing air
-              tickets to savvy customers seeking the lowest price available.
-            </p>
-            <div class="btns">
-              <!-- <a href="https://fly365.com" class="btn" target="_blank"><i class="fas fa-eye"></i> View</a> -->
-              <!-- <a href="https://github.com/jigar-sable/TSF-Bank" class="btn" target="_blank">Code <i class="fas fa-code"></i></a> -->
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="box tilt">
-        <img draggable="false" src="./assests/images/projects/Tajawal 2.png" alt="Tajawal website" />
-        <div class="content">
-          <div class="tag">
-            <h3>Tajawal website</h3>
-          </div>
-          <div class="desc">
-            <p>
-              Tajawal caters to the diverse needs of travellers from the UAE and beyond. By offering
-              competitively-priced flights on over 450 airlines, more than 1.5 million hotels. </p>
-            <div class="btns">
-              <a href="https://www.tajawal.com/en" class="btn" target="_blank"><i class="fas fa-eye"></i> View</a>
-              <!-- <a href="https://github.com/jigar-sable/JavaScript-Projects/tree/main/projects/issuetracker" class="btn" target="_blank">Code <i class="fas fa-code"></i></a> -->
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="box tilt">
-        <img draggable="false" src="./assests/images/projects/Anaity.png" alt="Anaity Wibsite" />
-        <div class="content">
-          <div class="tag">
-            <h3>Anaity Wibsite</h3>
-          </div>
-          <div class="desc">
-            <!-- <p>It's an android app which uses SQLite to store user accounts data. It provides feature to simply transact amount.</p> -->
-            <div class="btns">
-              <!-- <a href="https://github.com/jigar-sable/Basic_Banking_App" class="btn" target="_blank"><i class="fas fa-eye"></i> View</a> -->
-              <!-- <a href="https://github.com/jigar-sable/Basic_Banking_App" class="btn" target="_blank">Code <i class="fas fa-code"></i></a> -->
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-    <!-- 
-<div class="viewall">
-  <a href="/projects" class="btn"><span>View All</span>
-    <i class="fas fa-arrow-right"></i>
-</a>
-</div> -->
-
-  </section>
-  <!-- work project section ends -->
-
-  <!-- experience section starts -->
-  <section class="experience" id="experience">
-
-    <h2 class="heading"><i class="fas fa-briefcase"></i> Experience </h2>
-
-    <div class="timeline">
-
-      <div class="container right">
-        <div class="content">
-          <div class="tag">
-            <h2>Nana</h2>
-          </div>
-          <div class="desc">
-            <h3>Frontend Developer | Midlevel | fulltime</h3>
-            <p> <strong>
-                November 2021 - Present
-              </strong> </p>
-            <p>
-              Converting PSD into clean and flexible HTML , CSS (SCSS) and JavaScript
-              <br>
-              - Ensure the technical feasibility of UI/UX designs
-              <br>
-              - Implemented HTML, CSS, JavaScript, SASS, CSS (also CSS-in-JS), NPM and JavaScript libraries and
-              framework.
-              <br>
-              - Optimize application for maximum speed and scalability
-              <br>
-              - Writing clean and high-quality code
-              <br>
-              - Use responsive web design to create applications that automatically conform to multiple screen
-              sizes/devices.
-              <br>
-              - Using React.js and Redux for SPA
-              <br>
-              - Built a personal web with Vanilla JavaScript.
-              <br>
-              - Ability to create, modify and optimize web pages and layouts.
-              <br>
-              - Develop responsive websites.
-              <br>
-              - Coordinate with graphic artists on integration of images, icons, banners, audio and other features of
-              the website.
-              <br>
-              - Focused on developing websites using React.js, Next js, Vue js, Angular 12, Vanilla JavaScript,
-              Typescript.
-              <br>
-              - Creative problem solver
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div class="container left">
-        <div class="content">
-          <div class="tag">
-            <h2>OLIT</h2>
-          </div>
-          <div class="desc">
-            <h3>Frontend Developer | Midlevel | fulltime</h3>
-            <p> <strong>
-                Setemper 2020 - November 2021
-              </strong> </p>
-            <p>
-              - working on facility management system software (FM).
-              <br>
-              - Implemented Alawaly website.
-              <br>
-              - Implemented Digital transformation in Asir website.
-              <br>
-
-              - Tech stack
-              ( Angular 10- Typescript - NgRx - ES6 - a=Angular Material UI - SASS - Bootstrap - HTML5 - CSS3 - Git )
-            </p>
-
-          </div>
-        </div>
-      </div>
-
-      <div class="container right">
-        <div class="content">
-          <div class="tag">
-            <h2>Fly365</h2>
-          </div>
-          <div class="desc">
-            <h3>Frontend Developer | Junior</h3>
-            <p>January 2020 - Aplie 2020</p>
-            <p>
-              - Contributing to building new mobile user experience using progressive web app(PWA).
-              <br>
-              - Tech stack: (Vue js, ES6, SASS, HTML5, CSS3, JavaScript, Webpack.)
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div class="container left">
-        <div class="content">
-          <div class="tag">
-            <h2>Tajawal</h2>
-          </div>
-          <div class="desc">
-            <h3>Frontend Developer | Junior</h3>
-            <p>January 2019 - January 2020</p>
-            <p>
-              - Migrating Tajawal and Almosafer from AngularJS to React.
-              <br>
-              - Revamp React lifecycle from the class components to functional components using React hooks.
-
-              <br>
-
-              - Tech stack
-              ( ReactJS - React Router - ES6 - PWA - Redux - Styled components - JSS - Material UI - JQuery - BEM - SASS
-              - Bootstrap - HTML5 - CSS3 - Git )
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div class="container right">
-        <div class="content">
-          <div class="tag">
-            <h2>Tajawal</h2>
-          </div>
-          <div class="desc">
-            <h3>Frontend Developer | Internship</h3>
-            <p>Augest 2018 - January 2019 </p>
-            <p>
-              - Develop new user-facing features.
-              <br>
-              - Ensure the technical feasibility of UI/UX designs.
-              <br>
-              - Optimize application for maximum speed and scalability.
-
-              <br>
-              - Assure that all user input is validated before submitting to back-end.
-              <br>
-              - Collaborate with other team members and stakeholders.
-              <br>
-
-              - Tech stack ( ReactJS - ES6 - Styled components - SASS - Bootstrap -
-              HTML5 - CSS3 - Git ).
-            </p>
-          </div>
-        </div>
-      </div>
-
-
-    </div>
-
-    <!-- <div class="morebtn">
-    <a href="/experience" class="btn"><span>View All</span>
-      <i class="fas fa-arrow-right"></i>
-  </a>
-  </div> -->
-
-    </div>
-
-  </section>
-  <!-- experience section ends -->
-
-  <!-- contact section starts -->
-  <!-- <section class="contact" id="contact">
-  
-  <h2 class="heading"><i class="fas fa-headset"></i> Get in <span>Touch</span></h2>
-
-  <div class="container">
-    <div class="content">
-      <div class="image-box">
-        <img draggable="false" src="./assests/images/contact1.png" alt="">
-      </div>
-    <form action="#">
-      
-      <div class="form-group">
-        <div class="field">
-          <input type="text" name="name" placeholder="Name" required>
-          <i class='fas fa-user'></i>
-        </div>
-        <div class="field">
-          <input type="text" name="email" placeholder="Email" required>
-          <i class='fas fa-envelope'></i>
-        </div>
-        <div class="field">
-          <input type="text" name="phone" placeholder="Phone">
-          <i class='fas fa-phone-alt'></i>
-        </div>
-        <div class="message">
-        <textarea placeholder="Message" name="message" required></textarea>
-        <i class="fas fa-comment-dots"></i>
-        </div>
-        </div>
-      <div class="button-area">
-        <button type="submit" title="Sorry! This service hasn't active yet. Till then have live chat.">
-          Submit <i class="fa fa-paper-plane"></i></button>
-      </div>
-    </form>
-  </div>
-  </div>
-</section> -->
-  <!-- contact section ends -->
-
-
-  <!-- footer section starts -->
-  <section class="footer">
-
-    <div class="box-container">
-
-      <div class="box">
-        <p>Thank you for visiting my personal portfolio website. Connect with me over socials. <br /> </p>
-      </div>
-
-      <div class="box">
-        <!-- <h3>quick links</h3> -->
-        <a href="#home"><i class="fas fa-chevron-circle-right"></i> home</a>
-        <a href="#about"><i class="fas fa-chevron-circle-right"></i> about</a>
-        <a href="#skills"><i class="fas fa-chevron-circle-right"></i> skills</a>
-        <a href="#education"><i class="fas fa-chevron-circle-right"></i> education</a>
-        <a href="#work"><i class="fas fa-chevron-circle-right"></i> work</a>
-        <a href="#experience"><i class="fas fa-chevron-circle-right"></i> experience</a>
-      </div>
-
-      <div class="box">
-        <!-- <h3>contact info</h3> -->
-        <p> <a href="tel:+201063037388"><i class="fas fa-phone"></i> +201063037388</a></p>
-        <p> <a href="mailto:mohelsadany@gmail.com"> <i class="fas fa-envelope"></i> mohelsadany@gmail.com </a></p>
-        <p> <i class="fas fa-map-marked-alt"></i>Cairo-Egypt</p>
-        <div class="share">
-
-          <a href="https://www.linkedin.com/in/mohamed-elsadany-30427487/" class="fab fa-linkedin" target="_blank"></a>
-          <a href="https://github.com/mohelsadany" class="fab fa-github" target="_blank"></a>
-        </div>
-      </div>
-    </div>
-
-    <!-- <h1 class="credit">Designed with <i class="fa fa-heart pulse"></i> by <a href="https://www.linkedin.com/in/jigar-sable"> jigar sable</a></h1> -->
-
-  </section>
-  <!-- footer section ends -->
-
-
-  <!-- scroll top btn -->
-  <a href="#home" class="fas fa-angle-up " id="scroll-top"></a>
-  <!-- scroll back to top -->
-
-
-  <!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
-  <!-- jquery cdn -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
-    integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ=="
-    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-  <!-- typed.js cdn -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js"
-    integrity="sha512-1KbKusm/hAtkX5FScVR5G36wodIMnVd/aP04af06iyQTkD17szAMGNmxfNH+tEuFp3Og/P5G32L1qEC47CZbUQ=="
-    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-  <!-- particle.js links -->
-  <script src="./assests/js/particles.min.js"></script>
-  <script src="./assests/js/app.js"></script>
-
-  <!-- vanilla tilt.js links -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"
-    integrity="sha512-SttpKhJqONuBVxbRcuH0wezjuX+BoFoli0yPsnrAADcHsQMW8rkR84ItFHGIkPvhnlRnE2FaifDOUw+EltbuHg=="
-    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-  <!-- scroll reveal anim -->
-  <script src="https://unpkg.com/scrollreveal"></script>
-  <!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
-
-  <script src="./assests/js/script.js"></script>
-
+  <script src="./assests/js/main.js" defer></script>
 </body>
 
 </html>
