@@ -1301,3 +1301,9 @@ form .button-area{
   top: calc(100% - 12rem);
 }
 /* scroll top ends */
+/* Body copy reads as normal sentences, not Title Case */
+.about .content p,
+.work .desc p,
+.experience .desc p {
+  text-transform: none;
+}

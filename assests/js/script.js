@@ -53,7 +53,7 @@ function(){
 
 // <!-- typed js effect starts -->
     var typed = new Typed(".typing-text", {
-        strings: ["front end developer"],
+        strings: ["Frontend Developer"],
         loop: true,
         typeSpeed: 50,
 		backSpeed: 25,
